@@ -1,0 +1,18 @@
+[project]
+name = "tjm-project"
+version = "0.1.0"
+description = "Vision-Based Desktop Automation with Dynamic Icon Grounding"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "pyautogui",
+    "opencv-python",
+    "numpy",
+    "pillow",
+    "requests",
+    "pygetwindow",
+    "pywin32",
+]
+
+[tool.uv]
